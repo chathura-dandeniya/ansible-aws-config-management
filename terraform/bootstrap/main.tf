@@ -4,7 +4,7 @@ provider "aws" {
 
 # S3 bucket for Terraform remote state
 resource "aws_s3_bucket" "terraform_state" {
-  bucket = "cloudarc-terraform-state-084375585267"
+  bucket = "cloudarc-terraform-state-<YOUR-ACCOUNT-ID>"
 
   lifecycle {
     prevent_destroy = true
