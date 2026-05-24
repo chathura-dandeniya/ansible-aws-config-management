@@ -1,0 +1,8 @@
+---
+- name: Configure CloudArc webservers
+  hosts: role_webserver
+  become: true
+
+  roles:
+    - base
+    - nginx

@@ -1,0 +1,17 @@
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+*.tfvars
+backend.hcl
+
+# Ansible Vault (never commit unencrypted secrets)
+# vault.yml is committed but encrypted — that's fine
+
+# SSH keys
+*.pem
+id_rsa
+id_rsa.pub
+
+# OS
+.DS_Store
